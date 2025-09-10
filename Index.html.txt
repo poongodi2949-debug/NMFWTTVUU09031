@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poongodi's Interactive Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Interactive Portfolio Using HTML, CSS and JavaScript</h1>
+</header>
+<section>
+<h2>Introduction</h2>
+<p><b>Name:</b> Poongodi</p>
+<div class="contact">
+<div class="contact-info">
+<p><b>Address:</b> 3/501 Veppamara Street, Pudhur Arundhadhi Colony, Thamaraikuzham, Vediyangadu</p>
+<p><b>Mobile:</b> 8248620649</p>
+<p><b>Email:</b> <a href="mailto:poongodi2949@gmail.com">poongodi2949@gmail.com</a></p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Career Objective</h2>
+<p>To achieve <b>success in a job</b> while inspiring others and making a positive impact in the workplace.</p>
+</section>
+
+<section>
+<h2>Dream Project / Future Profile</h2>
+<p><b>Founder – Orphanage Service</b></p>
+<p><i>Changing Lives</i></p>
+<p><b>Tagline:</b> Helping children find their dreams</p>
+<ul>
+<li>Serve orphaned children with love and care</li>
+<li>Empower children to pursue their dreams</li>
+<li>Inspire self-reliance instead of dependency</li>
+</ul>
+<p><b>Motto:</b> “Dream, Be Courageous, Act” 🚀</p>
+</section>
+
+<section>
+<h2 onclick="toggleSection('skills-content')" style="cursor:pointer;">Skills <span id="skills-arrow">▼</span></h2>
+<div id="skills-content">
+<ul>
+<li>Programming: Python, C++</li>
+<li>English Communications (Completed Mudhalvan Course)</li>
+<li>Problem Solving</li>
+<li>Creativity</li>
+<li>Basic Computer Applications</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Projects & Achievements</h2>
+<ul>
+<li>Project Completed – Overview: English Communications</li>
+</ul>
+</section>
+
+<section>
+<h2 onclick="toggleSection('lang-content')" style="cursor:pointer;">Languages Known <span id="lang-arrow">▼</span></h2>
+<div id="lang-content">
+<ul>
+<li>Tamil – Reading and Writing</li>
+<li>English – Reading and Writing</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Learning & Inspiration</h2>
+<ul>
+<li>Completed Mudhalvan Course – Improved English Communication & Leadership Skills</li>
+<li>Inspired by Dr. A.P.J. Abdul Kalam – “Missile Man of India”</li>
+</ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
